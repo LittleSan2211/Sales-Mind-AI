@@ -24,3 +24,10 @@ Deployment
 Cloud
 → Later
 ```
+
+``` 
+services/ --> for helper functions like sending emails, generating tokens, calculate means ,a verages sales etc.
+schemas/ --> Pydantic Schemas (Input/Output validation)
+
+core/ --> App Configuration & Security Settings
+```
