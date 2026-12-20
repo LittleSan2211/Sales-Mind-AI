@@ -1,0 +1,46 @@
+/* ------- Nav Bar -------  */
+.l-navbar {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    height: 60px;
+    background-color: #1b1f25;
+}
+
+.l-navbar nav {
+    display: flex;
+    justify-content: space-between;  /* Pehle ko left, doosre ko center, teesre ko right bhejega */
+    align-items: center;             /* Vertically center align karne ke liye */
+    width: 100%;                     /* Pure screen/parent ki width cover karega */
+}
+
+.l-navbar-heading {
+    font: 68% sans-serif;
+    margin-left: 3%;
+    color: var(--color-primary);
+}
+
+.l-navbar-links {
+    display: flex;
+    justify-content: space-between;
+    width: 18%;
+}
+
+.l-navbar-links a {
+    font-size: 105%;
+}
+
+.l-navbar-actions {
+    margin-right: 3%;
+    display: flex;
+    justify-content: space-between;
+    width: 13%;
+}
+
+.l-navbar-actions button:first-child {
+    border: none;
+    color : white;
+    background-color: var(--color-background);
+}
+
+.l-navbar-actions button:nth-child(2) {
+    height: 35px;
+}

@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* img {
+  max-width: 100%;
+  display: block;
+} */
+
+/* Global utility classes */
+
+.g-container {
+  width: min(100% - 32px, var(--container-width));
+  margin-inline: auto;
+}
+
+.g-section {
+  padding: var(--space-3xl) 0;
+}
+
+.g-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.g-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.g-btn-primary {
+  background: var(--color-primary);
+  color: #08111d;
+}
+
+.g-btn-primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.g-btn-secondary {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.g-btn-secondary:hover {
+  background: var(--color-card);
+}
+
+.g-heading {
+  margin: 0;
+  color: var(--color-text-primary);
+}
+
+.g-text-muted {
+  color: var(--color-text-secondary);
+}
+
+/* ================================
+   Global Typography
+   ================================ */
+
+.g-heading {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.g-subheading {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+
+/* ================================
+   Global Form Elements
+   ================================ */
+
+.g-label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  color: var(--color-text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+
+/* ================================
+   Global Options
+   ================================ */
+
+.g-options {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  margin: 0;
+  color: var(--color-text-secondary);
+
+  font-size: 13px;
+  line-height: 1.4;
+}

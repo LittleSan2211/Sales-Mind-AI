@@ -1,0 +1,463 @@
+.l-hero-section {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    margin-top: 8%;
+}
+
+.l-hero-badge {
+    border: 1px solid white;
+    border-radius: 10px;
+    width: 18%;
+    margin-left: 39%;
+    background-color: #1b1f25;
+}
+
+.l-hero-heading {
+    letter-spacing: 1.5px;
+    margin-top: 40px;
+    margin-right: 58px;
+}
+.l-hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+    margin-right: 58px;
+    margin-top: 30px;
+}
+
+.l-hero-description {
+    margin-top: 40px;
+    margin-right: 58px;
+}
+
+/* ------- Advanced Analytical Capabilities ------- */
+.l-capabilities {
+    background-color: #15181d;
+    padding-top: 2px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    padding-bottom: 100px;
+}
+
+.l-capabilities-header {
+    text-align: center;
+    margin-top: 65px;
+    margin-bottom: 60px;
+}
+
+.l-capabilities-header h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.l-capabilities-header p {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Capabilities Grid ------- */
+
+.l-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 0 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+
+/* ------- Capability Card ------- */
+
+.l-capability-card {
+    padding: 16px;
+    min-height: 130px;
+}
+
+.l-capability-card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+    border-color: white;
+}
+.l-capability-card h3 {
+    margin: 12px 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.l-capability-card p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Capability Icon ------- */
+
+.l-capability-icon {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #0d1117;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+
+    font-size: 16px;
+}
+
+
+/* ------- Grid Arrangement ------- */
+
+/* Forecasting */
+.l-capability-card:nth-child(1) {
+    grid-column: span 1;
+}
+
+/* Anomaly Detection */
+.l-capability-card:nth-child(2) {
+    grid-column: span 2;
+}
+
+/* Inventory AI */
+.l-capability-card:nth-child(3) {
+    grid-column: span 1;
+}
+
+/* Festival Events */
+.l-capability-card:nth-child(4) {
+    grid-column: span 1;
+}
+
+/* Dashboard Analytics */
+.l-capability-card:nth-child(5) {
+    grid-column: span 1;
+}
+
+/* API Integration */
+.l-capability-card:nth-child(6) {
+    grid-column: 1 / -1;
+}
+
+/* ------- Intelligent Pipeline ------- */
+
+.l-pipeline-section {
+    padding: 80px 10px 70px;
+    background-color: var(--color-background);
+}
+
+
+/* ------- Pipeline Header ------- */
+
+.l-pipeline-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.l-pipeline-header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.l-pipeline-header p {
+    margin: 8px 0 0;
+    font-size: 12px;
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Pipeline Steps Container ------- */
+
+.l-pipeline-steps {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    column-gap: 40px;
+
+    text-align: center;
+}
+
+
+/* ------- Connecting Line ------- */
+
+.l-pipeline-line {
+    position: absolute;
+
+    top: 24px;
+    left: 16.5%;
+    right: 16.5%;
+
+    height: 1px;
+
+    background-color: var(--color-border);
+
+    z-index: 0;
+}
+
+
+/* ------- Individual Step ------- */
+
+.l-pipeline-step {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ------- Number Box ------- */
+
+.l-pipeline-number {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 10px;
+
+    background-color: var(--color-card);
+
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+
+    color: var(--color-primary);
+
+    font-size: 24px;
+    font-weight: 600;
+}
+
+
+/* ------- Step Title ------- */
+
+.l-pipeline-step h3 {
+    margin: 0 0 6px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: var(--color-text-primary);
+}
+
+
+/* ------- Step Description ------- */
+
+.l-pipeline-step p {
+    max-width: 240px;
+
+    margin: 0;
+
+    font-size: 10px;
+    line-height: 1.45;
+
+    color: var(--color-text-secondary);
+}
+
+/* ------- Transparent Pricing ------- */
+
+.l-pricing-section {
+    padding: 70px 20px 75px;
+    background-color: var(--color-section);
+}
+
+
+/* ------- Pricing Header ------- */
+
+.l-pricing-header {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.l-pricing-header h2 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.l-pricing-header p {
+    margin: 8px 0 0;
+    font-size: 15px;
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Pricing Grid ------- */
+
+.l-pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* ------- Pricing Card ------- */
+
+.l-pricing-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 400px;
+    padding: 20px;
+
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Card Hover */
+
+.l-pricing-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--color-primary);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ------- Card Heading ------- */
+
+.l-pricing-card h3 {
+    margin: 0;
+    margin-top: 20px;
+
+    font-size: 22px;
+    font-weight: 600;
+
+    color: var(--color-text-primary);
+}
+
+
+/* ------- Card Description ------- */
+
+.l-pricing-description {
+    margin: 6px 0 14px;
+
+    font-size: 13px;
+    line-height: 1.4;
+
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Price ------- */
+
+.l-pricing-price {
+    margin-bottom: 10px;
+    margin-top: 10px;
+
+    font-size: 35px;
+    font-weight: 700;
+
+    color: var(--color-text-primary);
+}
+
+.l-pricing-price span {
+    margin-left: 3px;
+
+    font-size: 20px;
+    font-weight: 400;
+
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Feature List ------- */
+
+.l-pricing-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    font-size: 12px;
+    line-height: 1.4;
+
+    color: var(--color-text-secondary);
+}
+
+
+/* ------- Pricing Button ------- */
+
+.l-pricing-btn {
+    width: 100%;
+    margin-top: auto;
+
+    min-height: 34px;
+}
+
+
+/* ------- Professional / Popular Card ------- */
+
+.l-pricing-card-popular {
+    border-color: var(--color-primary);
+
+    transform: translateY(-4px);
+}
+
+
+/* Popular Card Hover */
+
+.l-pricing-card-popular:hover {
+    transform: translateY(-9px);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ------- Most Popular Badge ------- */
+
+.l-pricing-badge {
+    position: absolute;
+
+    top: -10px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    padding: 3px 11px;
+
+    border-radius: 10px;
+
+    background-color: var(--color-primary);
+
+    color: #08111d;
+
+    font-size: 8px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}

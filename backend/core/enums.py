@@ -6,6 +6,7 @@ from enum import Enum
 class UserRole(str, Enum):
     ADMIN = 'ADMIN'
     BUSINESS_USER = "BUSINESS_USER"
+    MANAGER = "MANAGER"
     TEAM_MEMBER = "TEAM_MEMBER" 
 
 class UserStatus(str, Enum):

@@ -1,5 +1,4 @@
-docs
-frontend
+docs/
 .env
 
 __pycache__/
@@ -7,3 +6,8 @@ __pycache__/
 .venv/
 
 *.pyc
+
+theme.md 
+
+tools.py
+seed_admin.py

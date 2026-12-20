@@ -1,0 +1,164 @@
+/* =========================
+   LOGIN PAGE
+   ========================= */
+
+.login {
+    width: min(100% - 32px, 400px);
+    padding: 28px;
+
+    background: rgba(15, 17, 21, 0.88);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35),
+        0 0 30px rgba(77, 163, 255, 0.05);
+}
+
+
+/* =========================
+   LOGIN HEADING
+   ========================= */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: var(--space-sm);
+}
+
+
+/* =========================
+   LOGIN SUBHEADING
+   ========================= */
+
+.login-subheading {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+
+/* =========================
+   LOGIN FORM
+   ========================= */
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+
+/* =========================
+   LOGIN INPUT
+   ========================= */
+
+.login-field {
+    width: 100%;
+    padding: 12px 14px;
+
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+
+    color: var(--color-text-primary);
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.login-field::placeholder {
+    color: var(--color-text-muted);
+}
+
+.login-field:focus {
+    border-color: var(--color-primary);
+
+    box-shadow:
+        0 0 0 3px rgba(77, 163, 255, 0.12),
+        0 0 15px rgba(77, 163, 255, 0.08);
+}
+
+
+/* =========================
+   LOGIN OPTIONS
+   ========================= */
+
+.login-form {
+    margin-top: var(--space-sm);
+}
+
+.login-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* =========================
+   LOGIN DIVIDER
+   ========================= */
+
+.login-divider {
+    margin: var(--space-lg) 0 var(--space-md);
+
+    text-align: center;
+    color: var(--color-text-muted);
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   LOGIN BUTTONS
+   ========================= */
+
+.login > .g-btn {
+    width: 100%;
+    margin-top: var(--space-sm);
+}
+
+
+/* =========================
+   LOGIN FOOTER
+   ========================= */
+
+.login-end {
+    margin: var(--space-lg) 0 0;
+
+    text-align: center;
+
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.login-end span {
+    color: var(--color-primary);
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: color 0.2s ease;
+}
+
+.login-end span:hover {
+    color: var(--color-primary-hover);
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 600px) {
+    .login {
+        padding: var(--space-lg);
+    }
+
+    .login-heading {
+        font-size: 28px;
+    }
+}
